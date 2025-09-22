@@ -31,7 +31,8 @@ This website serves as an online portfolio — basically, a place where I presen
 
 ## 🌍 Where can I see the project?
 
-The complete project code is publicly available on GitHub here:  
+The complete project Link is publicly available here:  
+https://yolisaqadiproject.netlify.app/
 
 
 ---
@@ -54,4 +55,5 @@ Feel free to reach out using the contact form on the site or via my GitHub profi
 Thank you for visiting my portfolio! 🙏🚀
 
 *— Yolisa Qadi, August 2025*
+
 
